@@ -27,7 +27,3 @@ The project utilizes a labeled dataset of tweets, where each tweet is annotated 
 ## Contributions
 
 Contributions, bug reports, and feedback are welcome. Feel free to open issues or submit pull requests on the GitHub repository.
-
-## License
-
-This project is licensed under the [MIT License](https://opensource.org/licenses/MIT).
